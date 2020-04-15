@@ -12,4 +12,4 @@ There are several main components in the autopilot, all contained in the `rospla
 * Estimator: Combines sensor information to estimate current position, speed, etc. needed for all other nodes.
 * Controller: Contains the PID loops that fly the plane to a specified airspeed, altitude, and ground course.
 * Path Follower: Uses a vector field to keep the plane on a provided orbit or line path
-* Path Manager: Take waypoints and generates paths between them. Provides these paths one at a time to the path follower.
+* [Path Manager](https://github.com/BYU-AUVSI/rosplane/wiki/Path-Manager): Take waypoints and generates paths between them. Provides these paths one at a time to the path follower.
